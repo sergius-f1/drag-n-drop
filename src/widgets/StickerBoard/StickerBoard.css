@@ -1,0 +1,9 @@
+.sticker-board {
+    box-sizing: border-box;
+    flex: 1;
+    position: relative;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}

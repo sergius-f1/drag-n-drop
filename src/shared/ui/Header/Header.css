@@ -1,0 +1,27 @@
+.header {
+    background-color: #0e0f15;
+    padding: 10px;
+}
+
+.header__list {
+    list-style-type: none;
+    gap: 16px;
+    display: flex;
+}
+
+.header__list-item {
+    display: inline-block;
+}
+
+.header__list-link {
+    color: var(--link);
+    text-decoration: none;
+}
+
+
+.header__list-link_active {
+    color: var(--link-active);
+    text-decoration: none;
+}
+
+
